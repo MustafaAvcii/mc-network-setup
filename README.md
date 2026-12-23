@@ -7,6 +7,14 @@ Kendi kurduğum çoklu Minecraft sunucu ağı için kullandığım eklentilerin 
 
 ---
 
+## Kullanılan Teknolojiler
+- **Proxy:** Velocity
+- **Sunucu çekirdeği:** Purpur / Paper tabanlı alt sunucular (Java 21)
+- **Eklenti ekosistemi:** LuckPerms, ItemsAdder, TAB, ViaVersion, ProtocolLib, packetevents
+- **Sürüm kontrolü:** Git & GitHub
+
+---
+
 ## 1. Sunucu yapısı
 
 | Katman | Klasör | Ne işe yarıyor |
@@ -56,6 +64,8 @@ Kendi kurduğum çoklu Minecraft sunucu ağı için kullandığım eklentilerin 
 
 ---
 
-## 3. Notlar
-- Sürüm çakışması olmaması için proxy ve alt sunuculardaki `ViaVersion` / `packetevents` / `voicechat` jar'larını güncellerken aynı anda kontrol ediyorum.
-- `.jar` ve `config` dosyaları repoda yok; sadece liste duruyor.
+## 3. Nasıl çalıştırılır?
+
+1. Repoyu klonla:
+   ```bash
+   git clone [https://github.com/MustafaAvcii/mc-network-setup.git](https://github.com/MustafaAvcii/mc-network-setup.git)
